@@ -27,7 +27,7 @@ export function DownloadsSection() {
         <span className="flex size-8 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
           <Download className="size-4" aria-hidden="true" />
         </span>
-        <h2 className="text-lg font-bold">Завантаження</h2>
+        <h2 className="text-section-title">Завантаження</h2>
       </div>
       <div className="grid gap-4 md:grid-cols-2">
         <Link
@@ -40,8 +40,8 @@ export function DownloadsSection() {
             <Monitor className="size-6" aria-hidden="true" />
           </span>
           <div className="flex-1">
-            <p className="font-bold">Завантажити для Windows</p>
-            <p className="text-sm text-white/80">Інсталятор (.msix)</p>
+            <p className="text-button-title">Завантажити для Windows</p>
+            <p className="text-caption text-white/80">Інсталятор (.msix)</p>
           </div>
           <ExternalLink className="size-5 shrink-0" aria-hidden="true" />
         </Link>
@@ -55,8 +55,8 @@ export function DownloadsSection() {
             <Laptop className="size-6" aria-hidden="true" />
           </span>
           <div className="flex-1">
-            <p className="font-bold">Завантажити для macOS</p>
-            <p className="text-sm text-white/80">Образ диска (.dmg)</p>
+            <p className="text-button-title">Завантажити для macOS</p>
+            <p className="text-caption text-white/80">Образ диска (.dmg)</p>
           </div>
           <ExternalLink className="size-5 shrink-0" aria-hidden="true" />
         </Link>
@@ -71,8 +71,8 @@ export function DownloadsSection() {
           <BookOpen className="size-6 text-foreground" aria-hidden="true" />
         </span>
         <div className="flex-1">
-          <p className="font-bold">Завантажити інструкцію</p>
-          <p className="text-sm text-muted-foreground">Короткий посібник користувача (.pdf)</p>
+          <p className="text-button-title">Завантажити інструкцію</p>
+          <p className="text-caption text-muted-foreground">Короткий посібник користувача (.pdf)</p>
         </div>
         <ExternalLink className="size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
       </Link>

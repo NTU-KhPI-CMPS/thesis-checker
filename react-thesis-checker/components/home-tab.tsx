@@ -21,9 +21,9 @@ export function HomeTab() {
           <span className="flex size-8 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
             <Info className="size-4" aria-hidden="true" />
           </span>
-          <h2 className="text-lg font-bold">Опис</h2>
+          <h2 className="text-section-title">Опис</h2>
         </div>
-        <p className="leading-relaxed text-muted-foreground">
+        <p className="text-body text-muted-foreground">
           Thesis Checker - це застосунок для автоматичної перевірки форматування дипломних та
           курсових робіт. Він аналізує .docx документ і знаходить невідповідності вимогам оформлення,
           заощаджуючи час на ручну вичитку.
@@ -37,13 +37,13 @@ export function HomeTab() {
           <span className="flex size-8 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
             <ImageIcon className="size-4" aria-hidden="true" />
           </span>
-          <h2 className="text-lg font-bold">Вставки з додатку</h2>
+          <h2 className="text-section-title">Вставки з додатку</h2>
         </div>
         <div className="grid gap-4">
           {screenshots.map(({ src, caption }) => (
             <figure key={src} className="overflow-hidden rounded-xl border border-border bg-card">
               <Image src={src} alt={caption} width={1600} height={1200} className="h-auto w-full" />
-              <figcaption className="border-t border-border px-4 py-2 text-sm text-muted-foreground">
+              <figcaption className="border-t border-border px-4 py-2 text-caption text-muted-foreground">
                 {caption}
               </figcaption>
             </figure>
@@ -56,9 +56,9 @@ export function HomeTab() {
           <span className="flex size-8 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
             <FileText className="size-4" aria-hidden="true" />
           </span>
-          <h2 className="text-lg font-bold">Що собою являє проєкт</h2>
+          <h2 className="text-section-title">Що собою являє проєкт</h2>
         </div>
-        <p className="leading-relaxed text-muted-foreground">
+        <p className="text-body text-muted-foreground">
           Проєкт перевіряє документ за кількома чекерами: шрифт (назва і розмір), міжрядкові
           інтервали та відступи, вирівнювання абзаців і заголовків, а також інші правила оформлення.
           За результатами аналізу користувач отримує звіт про помилки та підказки, як їх виправити.
@@ -70,7 +70,7 @@ export function HomeTab() {
           <span className="flex size-8 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
             <Users className="size-4" aria-hidden="true" />
           </span>
-          <h2 className="text-lg font-bold">Розробники</h2>
+          <h2 className="text-section-title">Розробники</h2>
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
           {developers.map(({ name, role }) => (
@@ -78,11 +78,11 @@ export function HomeTab() {
               <div className="mb-4 flex aspect-[4/3] items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
                 <div className="flex flex-col items-center gap-2 text-center">
                   <UserRound className="size-8" aria-hidden="true" />
-                  <span className="text-xs font-medium">Фото розробника</span>
+                  <span className="text-entity-label">Фото розробника</span>
                 </div>
               </div>
               <p className="text-center font-semibold">{name}</p>
-              <p className="text-center text-sm text-muted-foreground">{role}</p>
+              <p className="text-center text-caption text-muted-foreground">{role}</p>
             </div>
           ))}
         </div>

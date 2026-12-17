@@ -24,7 +24,7 @@ export function TabNav() {
             href={href}
             aria-current={isActive ? "page" : undefined}
             className={cn(
-              "relative flex items-center gap-2 px-4 py-3 text-sm font-medium transition-colors",
+              "relative flex items-center gap-2 px-4 py-3 text-nav-link transition-colors",
               isActive ? "text-primary" : "text-muted-foreground hover:text-foreground",
             )}
           >
